@@ -22,7 +22,7 @@ If `bin/preview` fails with a missing-gem error, run `bundle install` first (sam
 
 ## Deployment
 
-Push to `main` → `.github/workflows/deploy.yml` builds the site with Ruby 3.3.5 in CI and force-pushes the built `_site/` to the `gh-pages` branch, which GitHub Pages serves at kaylairish.github.io. No manual deploy step. Don't commit a `Gemfile.lock` produced by a local build unless you're sure the resolved gem versions still work under CI's Ruby 3.3.5 — the local Homebrew Ruby version may resolve differently than CI's.
+Push to `main` → `.github/workflows/deploy.yml` builds the site with Ruby 3.3.x (latest patch) in CI and force-pushes the built `_site/` to the `gh-pages` branch, which GitHub Pages serves at kaylairish.github.io. No manual deploy step. Don't commit a `Gemfile.lock` produced by a local build unless you're sure the resolved gem versions still work under CI's Ruby 3.3.x — the local Homebrew Ruby version may resolve differently than CI's.
 
 ## Where content lives
 
