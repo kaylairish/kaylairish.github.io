@@ -7,15 +7,15 @@ nav_order: 5
 ---
 
 <p class="cv-actions">
-  <a href="{{ '/assets/pdf/Kayla_Irish_CV.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Download</a>
+  <a href="{{ '/assets/pdf/Kayla_Irish_CV.pdf' | relative_url }}?v={{ site.time | date: '%s' }}" target="_blank" rel="noopener noreferrer">Download</a>
 </p>
 
-<div id="cv-viewer" class="cv-viewer" data-pdf="{{ '/assets/pdf/Kayla_Irish_CV.pdf' | relative_url }}">
+<div id="cv-viewer" class="cv-viewer" data-pdf="{{ '/assets/pdf/Kayla_Irish_CV.pdf' | relative_url }}?v={{ site.time | date: '%s' }}">
   <p class="cv-viewer-status">Loading CV&hellip;</p>
 </div>
 
 <noscript>
-  <p><a href="{{ '/assets/pdf/Kayla_Irish_CV.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Download Kayla Irish&rsquo;s CV (PDF)</a></p>
+  <p><a href="{{ '/assets/pdf/Kayla_Irish_CV.pdf' | relative_url }}?v={{ site.time | date: '%s' }}" target="_blank" rel="noopener noreferrer">Download Kayla Irish&rsquo;s CV (PDF)</a></p>
 </noscript>
 
 <style>
